@@ -6,8 +6,7 @@
 2. **Clone the repository and navigate to the project folder**
 
 ```bash
-git clone <repo-url>
-cd <repo-folder>
+git clone (https://github.com/PatelEkta01/Praxes-Consultation-Service.git)
 ```
 
 # Build and Start the Application
